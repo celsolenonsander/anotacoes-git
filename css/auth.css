@@ -1,0 +1,51 @@
+/* Auth Specific Styles */
+#loginBtn {
+    border-radius: 25px;
+    padding: 8px 20px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+#loginBtn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+#userInfo {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 25px;
+    padding: 8px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+#userAvatar {
+    border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Login State */
+body:not(.user-logged-in) .require-auth {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+body.user-logged-in .require-auth {
+    opacity: 1;
+    pointer-events: all;
+}
+
+/* Auth Required Message */
+.auth-required-message {
+    background: linear-gradient(135deg, #ff6b6b, #ee5a24);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.auth-required-message i {
+    font-size: 3em;
+    margin-bottom: 10px;
+    display: block;
+}

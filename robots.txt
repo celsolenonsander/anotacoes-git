@@ -1,0 +1,51 @@
+# robots.txt para Git Notes App
+# Este arquivo instrui os robôs de busca sobre o que podem indexar
+
+User-agent: *
+Allow: /
+
+# URLs que não devem ser indexadas
+Disallow: /js/
+Disallow: /css/
+Disallow: /components/
+Disallow: /assets/
+
+# Sitemap (opcional - se tiver um)
+Sitemap: https://seu-usuario.github.io/git-notes/sitemap.xml
+
+# Crawl delay (opcional - para ser gentil com o servidor)
+Crawl-delay: 1
+
+# Allow Google to index the main page and important content
+Allow: /index.html
+Allow: /manifest.json
+
+# Block AI training bots (opcional)
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+# Instruções específicas para bots comuns
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
+
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Arquivos que podem ser acessados
+Allow: *.css
+Allow: *.js
+Allow: *.png
+Allow: *.jpg
+Allow: *.svg
+
+# Comentário: Este é um aplicativo web estático. 
+# A maioria do conteúdo é dinâmico via JavaScript após login.
+# Os bots devem focar na página principal para descrição do projeto.

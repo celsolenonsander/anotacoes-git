@@ -1,0 +1,56 @@
+<div class="glass-card p-4 h-100">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h3 class="mb-0 d-flex align-items-center">
+            <i class="bi bi-journal-text text-primary me-2"></i>
+            Minhas Anotações
+        </h3>
+        <div>
+            <span id="filteredNotesCount" class="badge bg-primary fs-6">
+                <span id="notesCount">0</span> anotações
+            </span>
+        </div>
+    </div>
+
+    <!-- Filtros e Busca -->
+    <div class="row mb-4">
+        <div class="col-md-6">
+            <div class="input-group">
+                <span class="input-group-text bg-white border-end-0">
+                    <i class="bi bi-search text-muted"></i>
+                </span>
+                <input type="text" id="searchInput" class="form-control search-box border-start-0" 
+                       placeholder="Buscar anotações...">
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="d-flex flex-wrap gap-2 justify-content-end">
+                <button class="btn btn-outline-primary btn-sm btn-category active" data-category="all">
+                    <i class="bi bi-grid"></i> Todas
+                </button>
+                <button class="btn btn-outline-success btn-sm btn-category" data-category="favoritas">
+                    <i class="bi bi-star"></i> Favoritas
+                </button>
+                <button class="btn btn-outline-info btn-sm" id="btnClearFilters">
+                    <i class="bi bi-x-circle"></i> Limpar
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Filtros de Categoria -->
+    <div class="mb-4">
+        <div class="d-flex flex-wrap gap-2" id="category-filters">
+            <!-- Filtros serão gerados dinamicamente -->
+        </div>
+    </div>
+
+    <!-- Lista de Anotações -->
+    <div id="notes-list-container" style="max-height: 600px; overflow-y: auto;">
+        <div class="text-center py-5">
+            <div class="spinner-border text-primary" role="status">
+                <span class="visually-hidden">Carregando...</span>
+            </div>
+            <p class="mt-2 text-muted">Carregando anotações...</p>
+        </div>
+    </div>
+</div>
