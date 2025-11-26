@@ -1,5 +1,5 @@
 // Helper functions
-export class Helpers {
+class Helpers {
     static slugify(text) {
         return text.toString().toLowerCase()
             .replace(/\s+/g, '-')

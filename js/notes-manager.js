@@ -1,6 +1,4 @@
-import { Helpers } from './utils/helpers.js';
-
-export class NotesManager {
+class NotesManager {
     constructor(storageManager) {
         this.storage = storageManager;
         this.anotacoes = [];
@@ -141,3 +139,5 @@ export class NotesManager {
         return this.editandoId !== null;
     }
 }
+
+window.NotesManager = NotesManager;

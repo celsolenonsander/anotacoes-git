@@ -1,11 +1,11 @@
-// Firebase Configuration
+// Firebase Configuration - CONFIGURAR DEPOIS
 const firebaseConfig = {
-    apiKey: "AIzaSyYOUR_API_KEY_HERE",
-    authDomain: "your-project.firebaseapp.com",
-    projectId: "your-project-id",
-    storageBucket: "your-project.appspot.com",
-    messagingSenderId: "123456789",
-    appId: "your-app-id"
+    apiKey: "substituir-depois",
+    authDomain: "substituir-depois",
+    projectId: "substituir-depois", 
+    storageBucket: "substituir-depois",
+    messagingSenderId: "substituir-depois",
+    appId: "substituir-depois"
 };
 
 // Initialize Firebase

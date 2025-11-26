@@ -2,7 +2,7 @@
  * Validações para o aplicativo Git Notes
  */
 
-export class Validators {
+class Validators {
     /**
      * Valida o título de uma anotação
      * @param {string} titulo - Título a ser validado

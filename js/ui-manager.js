@@ -1,6 +1,4 @@
-import { Helpers } from './utils/helpers.js';
-
-export class UIManager {
+class UIManager {
     constructor(notesManager, categoriesManager) {
         this.notesManager = notesManager;
         this.categoriesManager = categoriesManager;
@@ -227,3 +225,5 @@ export class UIManager {
         });
     }
 }
+
+window.UIManager = UIManager;

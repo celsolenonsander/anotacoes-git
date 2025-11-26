@@ -1,6 +1,4 @@
-import { CATEGORIAS_PADRAO, ANOTACOES_PADRAO } from './utils/constants.js';
-
-export class StorageManager {
+class StorageManager {
     constructor() {
         this.userId = null;
     }
@@ -9,7 +7,6 @@ export class StorageManager {
         this.userId = user ? user.uid : null;
     }
 
-    // ===== ANOTAÇÕES =====
     async getAnotacoes() {
         if (!this.userId) throw new Error('Usuário não autenticado');
 
@@ -22,7 +19,7 @@ export class StorageManager {
 
             if (snapshot.empty) {
                 await this.criarDadosPadrao();
-                return ANOTACOES_PADRAO;
+                return ANOTACOES_PADRAO; // ← Agora pega do window
             }
 
             return snapshot.docs.map(doc => ({
@@ -57,7 +54,6 @@ export class StorageManager {
             .delete();
     }
 
-    // ===== CATEGORIAS =====
     async getCategorias() {
         if (!this.userId) throw new Error('Usuário não autenticado');
 
@@ -69,7 +65,7 @@ export class StorageManager {
 
             if (snapshot.empty) {
                 await this.criarDadosPadrao();
-                return CATEGORIAS_PADRAO;
+                return CATEGORIAS_PADRAO; // ← Agora pega do window
             }
 
             return snapshot.docs.map(doc => ({
@@ -104,7 +100,6 @@ export class StorageManager {
             .delete();
     }
 
-    // ===== DADOS PADRÃO =====
     async criarDadosPadrao() {
         if (!this.userId) return;
 
@@ -126,7 +121,6 @@ export class StorageManager {
         await batch.commit();
     }
 
-    // ===== EXPORT/IMPORT =====
     async exportData() {
         const [anotacoes, categorias] = await Promise.all([
             this.getAnotacoes(),
@@ -172,3 +166,6 @@ export class StorageManager {
         await batch.commit();
     }
 }
+
+// ↓ LINHA MAIS IMPORTANTE ↓
+window.StorageManager = StorageManager;

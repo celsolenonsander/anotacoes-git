@@ -1,7 +1,4 @@
-import { CATEGORIAS_PADRAO } from './utils/constants.js';
-import { Helpers } from './utils/helpers.js';
-
-export class CategoriesManager {
+class CategoriesManager {
     constructor(storageManager) {
         this.storage = storageManager;
         this.categorias = [];

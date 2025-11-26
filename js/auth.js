@@ -1,6 +1,4 @@
-import { Helpers } from './utils/helpers.js';
-
-export class AuthManager {
+class AuthManager {
     constructor() {
         this.user = null;
         this.init();

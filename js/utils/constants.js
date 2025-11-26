@@ -1,5 +1,5 @@
 // App Constants
-export const CATEGORIAS_PADRAO = [
+const CATEGORIAS_PADRAO = [
     { id: 'branch', nome: 'Branch', cor: '#198754', icone: 'diagram-3' },
     { id: 'commit', nome: 'Commit', cor: '#0dcaf0', icone: 'check-circle' },
     { id: 'push', nome: 'Push', cor: '#ffc107', icone: 'upload' },
@@ -10,7 +10,7 @@ export const CATEGORIAS_PADRAO = [
     { id: 'tag', nome: 'Tag', cor: '#6c757d', icone: 'tag' }
 ];
 
-export const ANOTACOES_PADRAO = [
+const ANOTACOES_PADRAO = [
     {
         id: '1',
         titulo: "Trocar de branch",
@@ -130,7 +130,7 @@ export const ANOTACOES_PADRAO = [
     }
 ];
 
-export const STORAGE_KEYS = {
+const STORAGE_KEYS = {
     USER_PREFERENCES: 'userPreferences',
     OFFLINE_DATA: 'offlineData'
 };
